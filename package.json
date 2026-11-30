@@ -35,7 +35,7 @@
     "pagefind": "^1.5.2",
     "prettier": "^3.9.10",
     "prettier-plugin-astro": "^1.1.1",
-    "rollup": "^4.65.0",
+    "rollup": "^4.68.8",
     "typescript": "^6.0.3"
   },
   "overrides": {
